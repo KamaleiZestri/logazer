@@ -1,0 +1,15 @@
+ {
+    "version": "1.0.0",
+    "contributors": [
+        "KamaleiZestri"
+    ],
+    "license": "MIT",
+    "tags": [
+    ],
+    "classPath": "src",
+    "releasenote": "1.0.0",
+    "dependencies": {},
+    "name": "logazer",
+    "description": "Simple and reimplementable logger.",
+    "url": "https://github.com/KamaleiZestri/logazer"
+}
